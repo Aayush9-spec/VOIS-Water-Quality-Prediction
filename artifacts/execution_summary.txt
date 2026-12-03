@@ -1,0 +1,39 @@
+WATER QUALITY PROJECT — EXECUTION SUMMARY
+
+Dataset: 3276 rows, 10 columns
+
+Duplicates: 0
+
+Missing values: {'ph': 491, 'Hardness': 0, 'Solids': 0, 'Chloramines': 0, 'Sulfate': 781, 'Conductivity': 0, 'Organic_carbon': 0, 'Trihalomethanes': 162, 'Turbidity': 0, 'Potability': 0}
+
+Class counts: {0: 1998, 1: 1278}
+
+Best model by F1: Logistic Regression
+
+              Model  Accuracy  Precision   Recall  F1-score
+Logistic Regression  0.524390   0.414634 0.531250  0.465753
+      Random Forest  0.663110   0.625899 0.339844  0.440506
+      Decision Tree  0.660061   0.634146 0.304688  0.411609
+
+Confusion matrix (rows=true, columns=predicted):
+[[208 192]
+ [120 136]]
+
+Classification report:
+                 precision    recall  f1-score   support
+
+Non-potable (0)       0.63      0.52      0.57       400
+    Potable (1)       0.41      0.53      0.47       256
+
+       accuracy                           0.52       656
+      macro avg       0.52      0.53      0.52       656
+   weighted avg       0.55      0.52      0.53       656
+
+
+Top Random Forest features:
+ph             0.133906
+Sulfate        0.128288
+Hardness       0.121120
+Chloramines    0.116942
+Solids         0.112619
+dtype: float64

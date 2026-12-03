@@ -1,0 +1,18 @@
+{
+  "best_model": "Logistic Regression",
+  "features": [
+    "ph",
+    "Hardness",
+    "Solids",
+    "Chloramines",
+    "Sulfate",
+    "Conductivity",
+    "Organic_carbon",
+    "Trihalomethanes",
+    "Turbidity"
+  ],
+  "target": "Potability",
+  "random_state": 42,
+  "test_size": 0.2,
+  "note": "Educational screening model only; not a substitute for certified laboratory testing."
+}
